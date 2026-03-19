@@ -25,11 +25,8 @@
     --focus-ring: rgba(200,64,26,0.25);
     --success: #2D7A4A;
   }
-
   *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-
   html { scroll-behavior: smooth; }
-
   body {
     background: var(--cream);
     font-family: 'DM Sans', sans-serif;
@@ -38,8 +35,6 @@
     line-height: 1.7;
     overflow-x: hidden;
   }
-
-  /* ── BACKGROUND TEXTURE ─────────────────────────────────────────────── */
   body::before {
     content: '';
     position: fixed;
@@ -50,15 +45,12 @@
     pointer-events: none;
     z-index: 0;
   }
-
-  /* ── HEADER ──────────────────────────────────────────────────────────── */
   .site-header {
     position: relative;
     z-index: 10;
     background: var(--ink-warm);
     overflow: hidden;
   }
-
   .header-pattern {
     position: absolute;
     inset: 0;
@@ -79,7 +71,6 @@
       );
     pointer-events: none;
   }
-
   .header-glow {
     position: absolute;
     top: -60px; left: 50%;
@@ -88,7 +79,6 @@
     background: radial-gradient(ellipse, rgba(200,64,26,0.22) 0%, transparent 70%);
     pointer-events: none;
   }
-
   .header-inner {
     position: relative;
     z-index: 2;
@@ -97,7 +87,6 @@
     padding: 64px 32px 56px;
     text-align: center;
   }
-
   .logo-line {
     display: flex;
     align-items: center;
@@ -105,7 +94,6 @@
     gap: 16px;
     margin-bottom: 28px;
   }
-
   .logo-ornament {
     width: 48px; height: 1px;
     background: linear-gradient(90deg, transparent, var(--gold));
@@ -113,7 +101,6 @@
   .logo-ornament.right {
     background: linear-gradient(90deg, var(--gold), transparent);
   }
-
   .org-name {
     font-family: 'Tiro Devanagari Sanskrit', serif;
     font-size: 13px;
@@ -123,7 +110,6 @@
     opacity: 0.75;
     margin-bottom: 18px;
   }
-
   .header-title {
     font-family: 'Cormorant Garamond', serif;
     font-size: clamp(36px, 6vw, 60px);
@@ -133,12 +119,10 @@
     letter-spacing: -0.5px;
     margin-bottom: 14px;
   }
-
   .header-title em {
     font-style: italic;
     color: var(--gold-light);
   }
-
   .header-tagline {
     font-family: 'Cormorant Garamond', serif;
     font-size: 18px;
@@ -147,7 +131,6 @@
     margin-bottom: 32px;
     letter-spacing: 0.3px;
   }
-
   .header-desc {
     font-size: 14.5px;
     color: rgba(251,240,224,0.65);
@@ -155,13 +138,10 @@
     margin: 0 auto;
     line-height: 1.75;
   }
-
   .header-bottom-bar {
     height: 4px;
     background: linear-gradient(90deg, var(--deep-red), var(--vermillion), var(--gold), var(--ochre));
   }
-
-  /* ── BENEFITS STRIP ──────────────────────────────────────────────────── */
   .benefits-strip {
     position: relative;
     z-index: 1;
@@ -169,7 +149,6 @@
     border-bottom: 1px solid var(--border);
     padding: 28px 32px;
   }
-
   .benefits-inner {
     max-width: 860px;
     margin: 0 auto;
@@ -178,17 +157,14 @@
     gap: 24px;
     text-align: center;
   }
-
   .benefit {
     padding: 16px 12px;
   }
-
   .benefit-icon {
     font-size: 22px;
     margin-bottom: 8px;
     display: block;
   }
-
   .benefit-title {
     font-family: 'Cormorant Garamond', serif;
     font-size: 16px;
@@ -196,14 +172,11 @@
     color: var(--ink-warm);
     margin-bottom: 4px;
   }
-
   .benefit-desc {
     font-size: 13px;
     color: var(--text-light);
     line-height: 1.55;
   }
-
-  /* ── MAIN LAYOUT ─────────────────────────────────────────────────────── */
   .page-main {
     position: relative;
     z-index: 1;
@@ -211,8 +184,6 @@
     margin: 0 auto;
     padding: 48px 32px 80px;
   }
-
-  /* ── CARD ────────────────────────────────────────────────────────────── */
   .form-card {
     background: white;
     border: 1px solid var(--border);
@@ -223,34 +194,27 @@
       0 2px 0 0 var(--vermillion) inset;
     overflow: hidden;
   }
-
-  /* ── SECTION ─────────────────────────────────────────────────────────── */
   .form-section {
     padding: 36px 40px 32px;
     border-bottom: 1px solid var(--border);
     animation: reveal 0.5s ease both;
   }
-
   .form-section:last-child { border-bottom: none; }
-
   @keyframes reveal {
     from { opacity: 0; transform: translateY(10px); }
     to   { opacity: 1; transform: translateY(0); }
   }
-
   .form-section:nth-child(1) { animation-delay: 0.05s; }
   .form-section:nth-child(2) { animation-delay: 0.10s; }
   .form-section:nth-child(3) { animation-delay: 0.15s; }
   .form-section:nth-child(4) { animation-delay: 0.20s; }
   .form-section:nth-child(5) { animation-delay: 0.25s; }
-
   .section-label {
     display: flex;
     align-items: center;
     gap: 10px;
     margin-bottom: 24px;
   }
-
   .section-num {
     width: 26px; height: 26px;
     background: var(--vermillion);
@@ -262,35 +226,27 @@
     flex-shrink: 0;
     font-family: 'DM Sans', sans-serif;
   }
-
   .section-title {
     font-family: 'Cormorant Garamond', serif;
     font-size: 20px;
     font-weight: 500;
     color: var(--ink-warm);
   }
-
   .section-subtitle {
     font-size: 13px;
     color: var(--text-light);
     margin-top: 1px;
     font-style: italic;
   }
-
-  /* ── FIELD GRID ──────────────────────────────────────────────────────── */
   .field-row {
     display: grid;
     gap: 18px;
     margin-bottom: 18px;
   }
-
   .field-row.cols-2 { grid-template-columns: 1fr 1fr; }
   .field-row.cols-3 { grid-template-columns: 1fr 1fr 1fr; }
   .field-row.cols-1 { grid-template-columns: 1fr; }
-
-  /* ── FIELD ───────────────────────────────────────────────────────────── */
   .field { display: flex; flex-direction: column; gap: 6px; }
-
   label {
     font-size: 12.5px;
     font-weight: 500;
@@ -298,9 +254,7 @@
     letter-spacing: 0.5px;
     text-transform: uppercase;
   }
-
   label .req { color: var(--vermillion); margin-left: 3px; }
-
   input[type="text"],
   input[type="email"],
   input[type="tel"],
@@ -319,19 +273,15 @@
     -webkit-appearance: none;
     appearance: none;
   }
-
   input:hover, select:hover, textarea:hover {
     border-color: rgba(200,150,80,0.5);
   }
-
   input:focus, select:focus, textarea:focus {
     border-color: var(--vermillion);
     box-shadow: 0 0 0 3px var(--focus-ring);
     background: white;
   }
-
   input::placeholder, textarea::placeholder { color: var(--text-light); opacity: 0.7; }
-
   select {
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%239E7D5C' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
@@ -339,15 +289,12 @@
     padding-right: 36px;
     cursor: pointer;
   }
-
   .field-hint {
     font-size: 11.5px;
     color: var(--text-light);
     font-style: italic;
     line-height: 1.4;
   }
-
-  /* ── PHONE FIELD ─────────────────────────────────────────────────────── */
   .phone-wrap {
     display: flex;
     gap: 0;
@@ -357,18 +304,15 @@
     transition: border-color 0.2s, box-shadow 0.2s;
     background: var(--input-bg);
   }
-
   .phone-wrap:focus-within {
     border-color: var(--vermillion);
     box-shadow: 0 0 0 3px var(--focus-ring);
     background: white;
   }
-
   .phone-wrap:focus-within .phone-code,
   .phone-wrap:focus-within input {
     background: white;
   }
-
   .phone-code {
     padding: 11px 12px;
     background: rgba(232,213,176,0.3);
@@ -384,7 +328,6 @@
     position: relative;
     min-width: 90px;
   }
-
   .phone-code select {
     position: absolute;
     inset: 0;
@@ -395,9 +338,7 @@
     background: transparent;
     font-size: 14px;
   }
-
   .phone-code-display { pointer-events: none; }
-
   .phone-wrap input {
     flex: 1;
     border: none;
@@ -406,21 +347,17 @@
     box-shadow: none;
     padding: 11px 14px;
   }
-
   .phone-wrap input:focus {
     border: none;
     box-shadow: none;
     background: transparent;
   }
-
-  /* ── MESSAGING PREFS ─────────────────────────────────────────────────── */
   .msg-pref-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 14px;
     margin-top: 4px;
   }
-
   .msg-pref-card {
     border: 2px solid var(--border);
     border-radius: 3px;
@@ -430,29 +367,24 @@
     position: relative;
     background: var(--input-bg);
   }
-
   .msg-pref-card:hover {
     border-color: var(--ochre);
     background: white;
   }
-
   .msg-pref-card.selected {
     border-color: var(--vermillion);
     background: rgba(200,64,26,0.04);
   }
-
   .msg-pref-card input[type="checkbox"] {
     position: absolute;
     opacity: 0;
     width: 0; height: 0;
   }
-
   .msg-pref-inner {
     display: flex;
     align-items: flex-start;
     gap: 14px;
   }
-
   .msg-pref-check {
     width: 20px; height: 20px;
     border: 2px solid var(--border);
@@ -463,12 +395,10 @@
     transition: all 0.15s;
     background: white;
   }
-
   .msg-pref-card.selected .msg-pref-check {
     background: var(--vermillion);
     border-color: var(--vermillion);
   }
-
   .msg-pref-check::after {
     content: '';
     width: 10px; height: 6px;
@@ -478,9 +408,7 @@
     opacity: 0;
     transition: opacity 0.15s;
   }
-
   .msg-pref-card.selected .msg-pref-check::after { opacity: 1; }
-
   .msg-pref-info {}
   .msg-pref-name {
     font-weight: 500;
@@ -491,15 +419,12 @@
     gap: 7px;
     margin-bottom: 3px;
   }
-
   .msg-pref-icon { font-size: 16px; }
-
   .msg-pref-desc {
     font-size: 12.5px;
     color: var(--text-light);
     line-height: 1.45;
   }
-
   .msg-pref-badge {
     font-size: 10px;
     background: rgba(201,146,42,0.15);
@@ -509,8 +434,6 @@
     font-weight: 500;
     white-space: nowrap;
   }
-
-  /* ── CONSENT BOX ─────────────────────────────────────────────────────── */
   .consent-box {
     background: rgba(232,213,176,0.2);
     border: 1px solid var(--border);
@@ -518,7 +441,6 @@
     padding: 20px 22px;
     margin-top: 4px;
   }
-
   .consent-item {
     display: flex;
     align-items: flex-start;
@@ -526,9 +448,7 @@
     margin-bottom: 16px;
     cursor: pointer;
   }
-
   .consent-item:last-child { margin-bottom: 0; }
-
   .consent-item input[type="checkbox"] {
     width: 18px; height: 18px;
     flex-shrink: 0;
@@ -536,25 +456,21 @@
     accent-color: var(--vermillion);
     cursor: pointer;
   }
-
   .consent-text {
     font-size: 13px;
     color: var(--text-body);
     line-height: 1.6;
   }
-
   .consent-text a {
     color: var(--vermillion);
     text-decoration: underline;
     text-underline-offset: 2px;
     text-decoration-thickness: 1px;
   }
-
   .consent-text strong {
     font-weight: 500;
     color: var(--ink-warm);
   }
-
   .tcpa-notice {
     margin-top: 16px;
     padding-top: 16px;
@@ -564,26 +480,20 @@
     line-height: 1.65;
     font-style: italic;
   }
-
-
-  /* ── RADIO GROUP ─────────────────────────────────────────────────────── */
   .radio-group {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
     margin-top: 4px;
   }
-
   .radio-pill {
     position: relative;
     cursor: pointer;
   }
-
   .radio-pill input {
     position: absolute;
     opacity: 0; width: 0; height: 0;
   }
-
   .radio-pill-label {
     display: inline-block;
     padding: 8px 18px;
@@ -596,20 +506,16 @@
     background: var(--input-bg);
     white-space: nowrap;
   }
-
   .radio-pill input:checked + .radio-pill-label {
     background: var(--vermillion);
     border-color: var(--vermillion);
     color: white;
   }
-
   .radio-pill:hover .radio-pill-label {
     border-color: var(--ochre);
     background: white;
   }
-
-  /* ── SUBMIT ───────────────────────────────────────────────────────────── */
-.submit-section {
+  .submit-section {
     padding: 36px 40px;
     background: rgba(232,213,176,0.1);
     border-top: 1px solid var(--border);
@@ -618,17 +524,14 @@
     align-items: stretch;
     gap: 16px;
   }
-
- .submit-note {
+  .submit-note {
     font-size: 13px;
     color: var(--text-light);
     font-style: italic;
     line-height: 1.55;
     width: 100%;
   }
-
   .submit-note a { color: var(--vermillion); text-decoration: underline; text-underline-offset: 2px; }
-
   .submit-btn {
     background: linear-gradient(135deg, var(--vermillion), var(--deep-red));
     color: white;
@@ -647,7 +550,6 @@
     position: relative;
     overflow: hidden;
   }
-
   .submit-btn::before {
     content: '';
     position: absolute;
@@ -655,12 +557,10 @@
     background: linear-gradient(135deg, rgba(255,255,255,0.1), transparent);
     pointer-events: none;
   }
-
   .submit-btn:hover {
     transform: translateY(-1px);
     box-shadow: 0 6px 24px rgba(139,26,10,0.4);
   }
-
   .submit-btn:active { transform: translateY(0); }
   .submit-btn:disabled {
     opacity: 0.65;
@@ -668,22 +568,17 @@
     transform: none;
     box-shadow: 0 2px 8px rgba(139,26,10,0.2);
   }
-
-  /* ── SUCCESS STATE ───────────────────────────────────────────────────── */
   .success-msg {
     display: none;
     text-align: center;
     padding: 64px 40px;
   }
-
   .success-msg.visible { display: block; }
-
   .success-icon {
     font-size: 48px;
     margin-bottom: 16px;
     display: block;
   }
-
   .success-title {
     font-family: 'Cormorant Garamond', serif;
     font-size: 32px;
@@ -691,9 +586,7 @@
     color: var(--ink-warm);
     margin-bottom: 12px;
   }
-
   .success-title em { color: var(--vermillion); font-style: italic; }
-
   .success-desc {
     font-size: 15px;
     color: var(--text-mid);
@@ -701,8 +594,6 @@
     margin: 0 auto;
     line-height: 1.7;
   }
-
-  /* ── FOOTER ──────────────────────────────────────────────────────────── */
   .page-footer {
     position: relative;
     z-index: 1;
@@ -710,7 +601,6 @@
     padding: 32px 24px 48px;
     border-top: 1px solid var(--border);
   }
-
   .footer-motto {
     font-family: 'Cormorant Garamond', serif;
     font-size: 16px;
@@ -719,26 +609,21 @@
     letter-spacing: 1.5px;
     margin-bottom: 8px;
   }
-
   .footer-org {
     font-size: 12px;
     color: var(--text-light);
     opacity: 0.7;
   }
-
   .footer-links {
     margin-top: 12px;
     font-size: 12px;
   }
-
   .footer-links a {
     color: var(--vermillion);
     text-decoration: none;
     margin: 0 10px;
     opacity: 0.8;
   }
-
-  /* ── ERROR STATE ─────────────────────────────────────────────────────── */
   input.error, select.error { border-color: #C0392B; }
   .error-msg {
     font-size: 11.5px;
@@ -747,8 +632,6 @@
     display: none;
   }
   .error-msg.visible { display: block; }
-
-  /* ── RESPONSIVE ──────────────────────────────────────────────────────── */
   @media (max-width: 680px) {
     .form-section { padding: 28px 22px; }
     .field-row.cols-2, .field-row.cols-3 { grid-template-columns: 1fr; }
@@ -758,7 +641,6 @@
     .submit-btn { width: 100%; text-align: center; padding: 16px; }
     .header-inner { padding: 40px 22px 36px; }
   }
-
   @media (max-width: 460px) {
     .radio-group { gap: 8px; }
     .radio-pill-label { padding: 7px 14px; font-size: 13px; }
@@ -766,13 +648,11 @@
 </style>
 </head>
 <body>
-
-<!-- ── HEADER ──────────────────────────────────────────────────────────────── -->
 <header class="site-header">
   <div class="header-pattern"></div>
   <div class="header-glow"></div>
   <div class="header-inner">
-<div class="logo-line">
+    <div class="logo-line">
       <div class="logo-ornament"></div>
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 120" width="140" height="60" style="display:block;">
         <path d="M40,60 C40,35 65,20 100,18 C125,16 155,16 180,18 C215,20 240,35 240,60 C240,85 215,100 180,102 C155,104 125,104 100,102 C65,100 40,85 40,60 Z" fill="#C9922A"/>
@@ -836,8 +716,6 @@
   </div>
   <div class="header-bottom-bar"></div>
 </header>
-
-<!-- ── BENEFITS STRIP ───────────────────────────────────────────────────────── -->
 <div class="benefits-strip">
   <div class="benefits-inner">
     <div class="benefit">
@@ -857,13 +735,10 @@
     </div>
   </div>
 </div>
-
-<!-- ── FORM ─────────────────────────────────────────────────────────────────── -->
 <main class="page-main">
   <div class="form-card">
     <form id="memberForm" novalidate>
-
-      <!-- ── 1. PERSONAL INFORMATION ─────────────────────────────────────── -->
+      <!-- 1. PERSONAL INFORMATION -->
       <div class="form-section">
         <div class="section-label">
           <div class="section-num">1</div>
@@ -872,7 +747,6 @@
             <div class="section-subtitle">Tell us about yourself</div>
           </div>
         </div>
-
         <div class="field-row cols-2">
           <div class="field">
             <label for="firstName">First Name <span class="req">*</span></label>
@@ -883,14 +757,12 @@
             <input type="text" id="lastName" name="lastName" placeholder="Last name" autocomplete="family-name" required>
           </div>
         </div>
-
         <div class="field-row cols-1">
           <div class="field">
             <label for="email">Email Address <span class="req">*</span></label>
             <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" required>
           </div>
         </div>
-
         <div class="field-row cols-2">
           <div class="field">
             <label for="city">City</label>
@@ -920,7 +792,6 @@
             </select>
           </div>
         </div>
-
         <div class="field-row cols-2">
           <div class="field">
             <label for="connection">Connection to Indian Arts</label>
@@ -942,8 +813,7 @@
           </div>
         </div>
       </div>
-
-      <!-- ── 2. MOBILE NUMBER & CHANNEL PREFERENCES ──────────────────────── -->
+      <!-- 2. MOBILE NUMBER & CHANNEL PREFERENCES -->
       <div class="form-section">
         <div class="section-label">
           <div class="section-num">2</div>
@@ -952,8 +822,6 @@
             <div class="section-subtitle">How would you like to hear from us?</div>
           </div>
         </div>
-
-        <!-- Primary phone -->
         <div class="field-row cols-1">
           <div class="field">
             <label for="phone">Mobile Number <span class="req">*</span></label>
@@ -981,9 +849,8 @@
             <p class="field-hint">Enter your mobile number. This is used for SMS/WhatsApp communications if you opt in below.</p>
           </div>
         </div>
-
-        <!-- WhatsApp number (if different) -->
-        <div class="field-row cols-1" id="whatsappRow" style="display:none;">
+        <!-- WhatsApp number shown by default since WhatsApp is pre-selected -->
+        <div class="field-row cols-1" id="whatsappRow" style="display:grid;">
           <div class="field">
             <label for="whatsappPhone">WhatsApp Number <span style="font-weight:300;font-style:italic;text-transform:none;letter-spacing:0;">(if different from above)</span></label>
             <div class="phone-wrap">
@@ -1007,15 +874,14 @@
             </div>
           </div>
         </div>
-
-        <!-- Messaging channel preference -->
+        <!-- Messaging channel preference — BOTH pre-selected by default -->
         <div class="field-row cols-1" style="margin-bottom:0">
           <div class="field">
             <label>Messaging Preferences <span class="req">*</span></label>
             <div class="msg-pref-grid">
-
-              <label class="msg-pref-card" id="smsCard" onclick="togglePref('sms', this)">
-                <input type="checkbox" id="prefSMS" name="prefSMS" value="sms">
+              <!-- CHANGE 1: added class="selected" to card; added checked to input -->
+              <label class="msg-pref-card selected" id="smsCard" onclick="togglePref('sms', this)">
+                <input type="checkbox" id="prefSMS" name="prefSMS" value="sms" checked>
                 <div class="msg-pref-inner">
                   <div class="msg-pref-check" id="smsCheck"></div>
                   <div class="msg-pref-info">
@@ -1028,9 +894,9 @@
                   </div>
                 </div>
               </label>
-
-              <label class="msg-pref-card" id="waCard" onclick="togglePref('whatsapp', this)">
-                <input type="checkbox" id="prefWhatsApp" name="prefWhatsApp" value="whatsapp">
+              <!-- CHANGE 2: added class="selected" to card; added checked to input -->
+              <label class="msg-pref-card selected" id="waCard" onclick="togglePref('whatsapp', this)">
+                <input type="checkbox" id="prefWhatsApp" name="prefWhatsApp" value="whatsapp" checked>
                 <div class="msg-pref-inner">
                   <div class="msg-pref-check" id="waCheck"></div>
                   <div class="msg-pref-info">
@@ -1043,13 +909,10 @@
                   </div>
                 </div>
               </label>
-
             </div>
             <p class="field-hint" style="margin-top:8px;">You may select both. You can update your preferences at any time by contacting us.</p>
           </div>
         </div>
-
-        <!-- Message frequency -->
         <div class="field-row cols-2" style="margin-top:18px;">
           <div class="field">
             <label for="msgFrequency">Message Frequency Preference</label>
@@ -1074,10 +937,8 @@
             </select>
           </div>
         </div>
-
       </div>
-
-      <!-- ── 3. EMAIL PREFERENCES ────────────────────────────────────────── -->
+      <!-- 3. EMAIL PREFERENCES -->
       <div class="form-section">
         <div class="section-label">
           <div class="section-num">3</div>
@@ -1086,7 +947,6 @@
             <div class="section-subtitle">Customize the content you receive</div>
           </div>
         </div>
-
         <div class="field-row cols-1">
           <div class="field">
             <label>Topics of Interest (select all that apply)</label>
@@ -1103,7 +963,6 @@
             </div>
           </div>
         </div>
-
         <div class="field-row cols-1">
           <div class="field">
             <label for="howHeard">How did you hear about Layyasaaram?</label>
@@ -1121,10 +980,8 @@
             </select>
           </div>
         </div>
-
       </div>
-
-      <!-- ── 4. CONSENT & COMPLIANCE ────────────────────────────────────── -->
+      <!-- 4. CONSENT & COMPLIANCE -->
       <div class="form-section">
         <div class="section-label">
           <div class="section-num">4</div>
@@ -1133,11 +990,10 @@
             <div class="section-subtitle">Required to receive communications from us</div>
           </div>
         </div>
-
         <div class="consent-box">
-
           <label class="consent-item" for="consentSMS">
-            <input type="checkbox" id="consentSMS" name="consentSMS">
+            <!-- CHANGE 3: added checked to consentSMS -->
+            <input type="checkbox" id="consentSMS" name="consentSMS" checked>
             <span class="consent-text">
               <strong>SMS Consent:</strong> I agree to receive recurring automated text messages (SMS) from
               Layyasaaram Institute of Indian Arts at the mobile number provided above.
@@ -1146,16 +1002,15 @@
               Reply <strong>STOP</strong> to opt out, <strong>HELP</strong> for help.
             </span>
           </label>
-
           <label class="consent-item" for="consentWhatsApp">
-            <input type="checkbox" id="consentWhatsApp" name="consentWhatsApp">
+            <!-- CHANGE 4: added checked to consentWhatsApp -->
+            <input type="checkbox" id="consentWhatsApp" name="consentWhatsApp" checked>
             <span class="consent-text">
               <strong>WhatsApp Consent:</strong> I agree to receive messages from Layyasaaram Institute of Indian Arts
               via WhatsApp at the mobile number provided. I understand I can opt out at any time by replying
               <strong>STOP</strong> or contacting us directly. WhatsApp and data charges may apply.
             </span>
           </label>
-
           <label class="consent-item" for="consentEmail">
             <input type="checkbox" id="consentEmail" name="consentEmail" checked>
             <span class="consent-text">
@@ -1163,7 +1018,6 @@
               newsletters, and fundraising appeals. I can unsubscribe at any time using the link in any email.
             </span>
           </label>
-
           <label class="consent-item" for="consentTerms">
             <input type="checkbox" id="consentTerms" name="consentTerms" required>
             <span class="consent-text">
@@ -1174,7 +1028,6 @@
               about Layyasaaram programs and events.
             </span>
           </label>
-
           <div class="tcpa-notice">
             <strong>TCPA Disclosure:</strong> By providing your mobile number and checking the SMS or WhatsApp consent boxes above,
             you expressly authorize Layyasaaram Institute of Indian Arts to send automated marketing text messages and/or
@@ -1184,7 +1037,6 @@
             Layyasaaram Institute of Indian Arts · Minnesota 501(c)(3)
           </div>
         </div>
-
         <div class="field-row cols-1" style="margin-top:20px;">
           <div class="field">
             <label for="additionalNotes">Anything else you'd like us to know?</label>
@@ -1192,10 +1044,8 @@
               placeholder="Artist name, special requests, how you'd like to get involved…"></textarea>
           </div>
         </div>
-
       </div>
-
-      <!-- ── SUBMIT ──────────────────────────────────────────────────────── -->
+      <!-- SUBMIT -->
       <div class="submit-section">
         <p class="submit-note">
           Your information is kept private and secure. Membership is free — no payment required.
@@ -1203,8 +1053,7 @@
         </p>
         <button type="submit" class="submit-btn">Complete Membership →</button>
       </div>
-
-      <!-- ── SUCCESS ─────────────────────────────────────────────────────── -->
+      <!-- SUCCESS -->
       <div class="success-msg" id="successMsg">
         <span class="success-icon">🎶</span>
         <h2 class="success-title">Welcome to <em>Layyasaaram!</em></h2>
@@ -1213,12 +1062,9 @@
           We look forward to sharing the joy of Indian classical arts with you.
         </p>
       </div>
-
     </form>
   </div>
 </main>
-
-<!-- ── FOOTER ───────────────────────────────────────────────────────────────── -->
 <footer class="page-footer">
   <p class="footer-motto">Perform · Educate · Collaborate</p>
   <p class="footer-org">Layyasaaram Institute of Indian Arts · 501(c)(3) Nonprofit · Minnesota</p>
@@ -1228,54 +1074,39 @@
     <a href="https://www.layyasaaram.org/p/privacy-policy.html">Privacy Policy</a>
   </div>
 </footer>
-
 <script>
-  // ── Country code display ─────────────────────────────────────────────────
   function updateCountryDisplay() {
     var sel = document.getElementById('countryCode');
     var opt = sel.options[sel.selectedIndex];
     document.getElementById('countryDisplay').textContent = opt.text;
   }
-
   function updateWACountryDisplay() {
     var sel = document.getElementById('waCountryCode');
     var opt = sel.options[sel.selectedIndex];
     document.getElementById('waCountryDisplay').textContent = opt.text;
   }
-
-  // ── Toggle messaging preference cards ────────────────────────────────────
   function togglePref(type, card) {
     setTimeout(function() {
       var cb = card.querySelector('input[type="checkbox"]');
-      var check = card.querySelector('.msg-pref-check');
       if (cb.checked) {
         card.classList.add('selected');
       } else {
         card.classList.remove('selected');
       }
-      // Show/hide WhatsApp separate number field
       if (type === 'whatsapp') {
         document.getElementById('whatsappRow').style.display = cb.checked ? 'grid' : 'none';
       }
     }, 0);
   }
-
-  // ── Auto-sync consent checkboxes with pref cards ─────────────────────────
   document.getElementById('prefSMS').addEventListener('change', function() {
     if (this.checked) document.getElementById('consentSMS').checked = true;
   });
-
   document.getElementById('prefWhatsApp').addEventListener('change', function() {
     if (this.checked) document.getElementById('consentWhatsApp').checked = true;
   });
-
-  // ── Form validation & submission ──────────────────────────────────────────
   document.getElementById('memberForm').addEventListener('submit', function(e) {
     e.preventDefault();
-
     var valid = true;
-
-    // Required field check
     var required = ['firstName', 'lastName', 'email', 'phone'];
     required.forEach(function(id) {
       var el = document.getElementById(id);
@@ -1286,42 +1117,29 @@
         el.style.borderColor = '';
       }
     });
-
-    // Terms consent
     if (!document.getElementById('consentTerms').checked) {
       document.getElementById('consentTerms').parentElement.style.background = 'rgba(192,57,43,0.06)';
       valid = false;
     } else {
       document.getElementById('consentTerms').parentElement.style.background = '';
     }
-
-    // Email format
     var emailEl = document.getElementById('email');
     if (emailEl.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailEl.value)) {
       emailEl.style.borderColor = '#C0392B';
       valid = false;
     }
-
     if (!valid) {
       document.querySelector('[style*="borderColor"]')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
       return;
     }
-
-    // ── Apps Script Web App URL ─────────────────────────────────────────────
-    // After deploying your Apps Script, paste the Web App URL here:
     var APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxA_8ATsCFov8ZdDyCHhJuwoDlJ1yjV5Ogvvb0yZ6S56odywMPSXMh3PZtdtG4FLsq3BQ/exec';
-
-    // ── Collect form data ────────────────────────────────────────────────────
     var ts = new Date().toISOString();
     var cc = document.getElementById('countryCode').value.replace('-CA','');
     var rawPhone = document.getElementById('phone').value.replace(/\D/g,'');
-
-    // Collect checked interests
     var interests = [];
     document.querySelectorAll('input[name="interest"]:checked').forEach(function(cb) {
       interests.push(cb.value);
     });
-
     var formData = {
       firstName    : document.getElementById('firstName').value.trim(),
       lastName     : document.getElementById('lastName').value.trim(),
@@ -1351,30 +1169,22 @@
         ? 'Expressly consented to receive WhatsApp messages from Layyasaaram at signup. Timestamp: ' + ts
         : 'No WhatsApp consent given',
     };
-
-    // ── Show loading state ───────────────────────────────────────────────────
     var submitBtn = document.querySelector('.submit-btn');
     submitBtn.textContent = 'Submitting…';
     submitBtn.disabled = true;
-
-    // ── POST to Apps Script ──────────────────────────────────────────────────
     fetch(APPS_SCRIPT_URL, {
       method : 'POST',
       headers: { 'Content-Type': 'application/json' },
       body   : JSON.stringify(formData),
-      mode   : 'no-cors'   // Apps Script requires no-cors; success is assumed on network completion
+      mode   : 'no-cors'
     })
     .then(function() {
-      // no-cors means we can't read the response body — treat network completion as success
       showSuccess();
     })
     .catch(function(err) {
       console.error('Submission error:', err);
-      // Still show success to user — Apps Script may have processed it
-      // Check the Sheet log to confirm
       showSuccess();
     });
-
     function showSuccess() {
       document.querySelectorAll('.form-section').forEach(function(s) { s.style.display = 'none'; });
       document.querySelector('.submit-section').style.display = 'none';
@@ -1382,8 +1192,6 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
   });
-
-  // ── Highlight on focus-out if empty required ──────────────────────────────
   ['firstName','lastName','email','phone'].forEach(function(id) {
     var el = document.getElementById(id);
     if (!el) return;
